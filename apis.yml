@@ -1,0 +1,28 @@
+aid: myfooddata-com
+name: MyFoodData Nutrition API
+description: 'MyFoodData Nutrition API is a company surfaced via the API Evangelist harvest backlog (source:
+  new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/myfooddata-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-22'
+modified: '2026-12-22'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://www.myfooddata.com
+- type: Documentation
+  url: https://www.myfooddata.com/developers
+x-submission-notes: Nutrition REST API + remote MCP, 3M+ foods (USDA FDC, national tables, branded, Open
+  Food Facts)
+x-submission-probe: root 200, fake path 404, /openapi.yaml 200 OpenAPI 3.1.0
